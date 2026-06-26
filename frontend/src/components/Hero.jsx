@@ -1,0 +1,102 @@
+import React from 'react'
+import { Link } from 'react-router-dom'
+import client1 from '../assets/client1.jpg'
+import client2 from '../assets/client2.jpg'
+import client3 from '../assets/client3.jpg'
+import client4 from '../assets/client4.jpg'
+import client5 from '../assets/client5.jpg'
+import client6 from '../assets/client6.jpg'
+import {FaStar} from 'react-icons/fa'
+
+const Hero = () => {
+  return (
+   <section className="bg-hero !bg-cover bg-no-repeat h-[722px] w-full">
+  <div className="max-padd-container relative top-32 xs:top-48">
+    <h1 className="h1 capitalize max-w-[41rem]">
+      Discover Properties You&apos;ll Love
+    </h1>
+    <p className="!my-5 max-w-[33rem] !pb-10">
+      From cozy apartments to luxury estates, explore a curated selection of
+      properties that fit every lifestyle and budget. <br /> Enjoy modern amenities,
+      prime locations, and unique features that make each home special. Start
+      your journey to finding a space you&apos;ll be proud to call your own.
+    </p>
+    {/* BUTTON */}
+    <div className="inline-flex items-center justify-center gap-4 bg-white rounded ring-1 ring-slate-900/5 !mt-4 pb-4">
+      <div className="text-center regular-14 loading-tight !pl-5 cursor-default">
+        <p className="regular-14 !px-2">
+          <span className="uppercase font-bold ">Enjoy luxury</span> living
+        </p>
+      </div>
+      <Link
+        to={"/listing"}
+        className="btn-dark !rounded-t1-none !rounded-b1-none !rounded-lg"
+      >
+        Explore
+      </Link>
+    </div>
+
+    {/* CLIENTS */}
+    <div className="flex flex-col gap-4 !mt-10 !mb-4 max-w-64 !py-10">
+      <div className="flex relative">
+        <img
+          src={client4}
+          alt="clients have enjoyed our services"
+          className="h-[46px] border-2 border-white shadow-sm rounded-full"
+        />
+        <img
+          src={client2}
+          alt="clients have enjoyed our services"
+          className="h-[46px] border-2 border-white shadow-sm rounded-full absolute left-8"
+        />
+        <img
+          src={client3}
+          alt="clients have enjoyed our services"
+          className="h-[46px] border-2 border-white shadow-sm rounded-full absolute left-16"
+        />
+        <img
+          src={client5}
+          alt="clients have enjoyed our services"
+          className="h-[46px] border-2 border-white shadow-sm rounded-full absolute left-24"
+        />
+        <img
+          src={client1}
+          alt="clients have enjoyed our services"
+          className="h-[46px] border-2 border-white shadow-sm rounded-full absolute left-32"
+        />
+        <img
+          src={client6}
+          alt="clients have enjoyed our services"
+          className="h-[46px] border-2 border-white shadow-sm rounded-full absolute left-40"
+        />
+        <div className="h-[46px] w-[46px] border-2 border-white shadow-sm bg-slate-500/70 text-white absolute left-48 rounded-full flexCenter text-xs font-semibold">
+          2.1k+
+        </div>
+      </div>
+      <div className="h5 !font-semibold max-w-52">
+        Clients successfully got their dream homes
+      </div>
+    </div>
+
+    {/* REVIEWS */}
+    <div className="flex flex-col sm:flex-row items-center gap-2">
+      <div className="flex gap-2 text-amber-300 text-xs">
+        <FaStar />
+        <FaStar />
+        <FaStar />
+        <FaStar />
+        <FaStar />
+      </div>
+      <div className="bold-14 sm:bold-16 relative top-1 text-slate-100">
+        4.8 <span className="regular-14 sm:regular-16 text-slate-400">
+          Excellent Reviews
+        </span>
+      </div>
+    </div>
+  </div>
+</section>
+
+  )
+}
+
+export default Hero
